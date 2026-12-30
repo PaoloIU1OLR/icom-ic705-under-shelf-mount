@@ -2,6 +2,8 @@
 
 3D printable swivel and tilt mount that hangs an **Icom IC-705** (IC705) ham radio transceiver under a wooden shelf.
 
+Inspired by the [IC-705 Swivel Mount by Ramus Labs](https://shop.ramuslabs.com/radio-mounts/ic705-swivel-mount/).
+
 🇮🇹 [Versione italiana](README.it.md)
 
 ![IC-705 mount under a shelf](images/hero.png)
@@ -85,6 +87,10 @@ You also need instant glue, a 2.5 mm wood drill bit and a screwdriver. The shelf
 - Leave slack in the cables and don't keep turning the mount the same way: there is no rotation stop.
 - Keep the rear openings clear and stop transmitting if the radio gets very hot.
 - This is an amateur project, provided as is. Have someone qualified check it before hanging a radio from it. You use it at your own risk.
+
+## License
+
+© 2026 IU1OLR. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): you may share and adapt these files for non-commercial use, crediting IU1OLR and keeping the same license. See [LICENSE](LICENSE).
 
 ## Credits
 

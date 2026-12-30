@@ -2,6 +2,8 @@
 
 Supporto girevole e inclinabile, stampabile in 3D, per appendere un ricetrasmettitore **Icom IC-705** (IC705) sotto una mensola di legno.
 
+Ispirato all'[IC-705 Swivel Mount di Ramus Labs](https://shop.ramuslabs.com/radio-mounts/ic705-swivel-mount/).
+
 🇬🇧 [English version](README.md)
 
 ![Supporto per IC-705 sotto una mensola](images/hero.png)
@@ -85,6 +87,10 @@ Servono anche colla istantanea, una punta da legno da 2,5 mm e un cacciavite. La
 - Lascia gioco ai cavi e non girare sempre nello stesso verso: non c'è un fermo alla rotazione.
 - Tieni libere le aperture posteriori e smetti di trasmettere se la radio scalda molto.
 - È un progetto amatoriale, fornito così com'è. Fallo controllare da una persona competente prima di appenderci una radio. Lo usi a tuo rischio.
+
+## Licenza
+
+© 2026 IU1OLR. Distribuito con licenza [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it): puoi condividere e modificare questi file per usi non commerciali, citando IU1OLR e mantenendo la stessa licenza. Vedi [LICENSE](LICENSE).
 
 ## Crediti
 
